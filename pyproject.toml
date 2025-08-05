@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "payments-consumer"
+version = "0.1.0"
+description = ""
+authors = ["BotirIslomboev <=>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.116.1"
+faststream = "^0.5.48"
+pydantic = "^2.11.7"
+pydantic-settings = "^2.10.1"
+mypy = "^1.17.1"
+ruff = "^0.12.7"
+
+[tool.mypy]
+strict = true
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
