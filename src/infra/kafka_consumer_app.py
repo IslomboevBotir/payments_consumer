@@ -7,7 +7,7 @@ settings = get_settings()
 
 def create_kafka_app() -> KafkaBroker:
     broker = KafkaBroker(
-        bootstrap_servers=settings.bootstrap_servers,
+        bootstrap_servers=settings.KAFKA_URL,
     )
     return broker
 
